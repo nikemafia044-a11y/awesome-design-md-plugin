@@ -1,12 +1,12 @@
 ---
 name: design-md
-description: Biblioteca de 84 DESIGN.md prontos, sistemas de design inspirados em marcas conhecidas (Stripe, Linear, Apple, Notion, Vercel, Airbnb, Spotify, Tesla e outras), do VoltAgent/awesome-design-md. Use quando o usuário pedir uma interface, site, landing page, app ou design system "no estilo de" uma marca, quiser escolher uma inspiração visual pronta, pedir um arquivo DESIGN.md ou quiser criar um design system no Claude Design a partir de um DESIGN.md.
+description: Biblioteca de 134 DESIGN.md prontos, sistemas de design inspirados em marcas conhecidas (Stripe, Linear, Apple, Notion, Vercel, Airbnb, Spotify, Tesla e outras), do VoltAgent/awesome-design-md. Use quando o usuário pedir uma interface, site, landing page, app ou design system "no estilo de" uma marca, quiser escolher uma inspiração visual pronta, pedir um arquivo DESIGN.md ou quiser criar um design system no Claude Design a partir de um DESIGN.md.
 license: MIT
 ---
 
 # Biblioteca DESIGN.md
 
-84 arquivos em `references/<slug>/DESIGN.md`. Cada um descreve a linguagem visual de uma marca (cores, tipografia, espaçamento, componentes, regras e o motivo de cada escolha) num formato que agentes conseguem seguir. São análises inspiradas nas marcas, não material oficial delas. A biblioteca é atualizada automaticamente a partir do VoltAgent/awesome-design-md (licença MIT).
+134 arquivos em `references/<slug>/DESIGN.md`. Cada um descreve a linguagem visual de uma marca (cores, tipografia, espaçamento, componentes, regras e o motivo de cada escolha) num formato que agentes conseguem seguir. São análises inspiradas nas marcas, não material oficial delas. A biblioteca é atualizada automaticamente a partir do VoltAgent/awesome-design-md (licença MIT).
 
 ## Como usar
 
