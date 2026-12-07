@@ -1,7 +1,7 @@
 {
-  "version": "1.20261203.0",
-  "upstream_commit": "dd50aa80080529ed23ef8e5a908e3fbd298ce625",
+  "version": "1.20261207.0",
+  "upstream_commit": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
   "brands": 134,
-  "content_hash": "3dc167b987bbee5c29f12dd56e9be17f4f571fd45b1495aa49e2a393a4982ec1",
-  "synced_at": "2026-12-03T07:38:22+00:00"
+  "content_hash": "86ca5849f3087c4180af5235ef0c4814da44ddfb7ee643ca7a21a0ec2c7878c6",
+  "synced_at": "2026-12-07T19:48:19+00:00"
 }
